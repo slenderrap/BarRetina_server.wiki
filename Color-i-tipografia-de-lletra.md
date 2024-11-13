@@ -6,6 +6,7 @@ Exemple de paleta de colors en triada:
 
 
 * rgb(144, 12, 63) rojo
+
 ![imatge](https://github.com/user-attachments/assets/5fa39987-00f6-4765-826c-816192cfb07d)
                          
 * rgb(70, 142, 85) verde                        
